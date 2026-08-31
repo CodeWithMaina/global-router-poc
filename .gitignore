@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# Jupyter / VS Code
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
